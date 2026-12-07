@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papyrus — Privacy Policy & Terms of Use</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    h1 { font-size: 1.5rem; margin-top: 28px; margin-bottom: 10px; }
+    h2 { font-size: 1.15rem; margin-top: 22px; margin-bottom: 8px; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 36px 0; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">Papyrus</div>
+      <div class="lang-switch">
+        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+        <button id="btn-tr" class="lang-btn" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <div id="content-en">
+      <div class="meta">Last Updated: December 7, 2026</div>
+
+      <h1>Privacy Policy</h1>
+      <p>
+        This Privacy Policy explains how <strong>Papyrus</strong> ("the App"), developed by Jokeizee, handles user data and device permissions.
+        Your privacy is our priority: Papyrus is designed as a <strong>local-first</strong> document reader and Text-to-Speech (TTS) application.
+      </p>
+
+      <h2>1. Local Data & Document Privacy</h2>
+      <ul>
+        <li><strong>No Document Uploads:</strong> All PDF, EPUB, DOCX, and TXT files you open, scan, or back up remain strictly on your device. We do not upload, store, or access your books, notes, highlights, reading statistics, or personal libraries on any external server.</li>
+        <li><strong>Local Preferences & Backups:</strong> Reading progress, custom themes, pronunciation rules (blacklist), and optional <code>.zip</code> backups are stored locally on your device.</li>
+      </ul>
+
+      <h2>2. Device Permissions Explained</h2>
+      <ul>
+        <li><strong>All Files Access (<code>MANAGE_EXTERNAL_STORAGE</code> / Storage):</strong> Used solely at your request to automatically scan your device for readable documents (PDF, EPUB, DOCX, TXT), open files you select, and create/restore local <code>.zip</code> backups of your library.</li>
+        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used optionally for the Floating Subtitle (Picture-in-Picture) feature, allowing you to view active TTS subtitles while using other apps.</li>
+        <li><strong>Internet & Network State:</strong> Used to display rewarded ads (AdMob), verify Premium subscriptions (RevenueCat), load fonts, use optional in-app Google Search/Translate WebView when you select text, and access device-provided online TTS voices if chosen.</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <p>The App integrates trusted third-party services that may collect limited technical identifiers (such as Advertising ID or purchase tokens) under their own privacy policies:</p>
+      <ul>
+        <li><strong>Google AdMob:</strong> Used to display optional rewarded video advertisements to earn in-app reading time (Papyrus Coins). (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>)</li>
+        <li><strong>RevenueCat & Google Play Billing:</strong> Used to securely process and validate optional Premium subscriptions and lifetime purchases. (<a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a>)</li>
+        <li><strong>Google Search & Google Translate (WebView):</strong> Only loaded when you explicitly tap "Search" or "Translate" on a selected word or phrase.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Papyrus is not directed to children under the age of 13. We do not knowingly collect personal information from children.</p>
+
+      <h2>5. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:jokeizee.support@gmail.com">jokeizee.support@gmail.com</a></p>
+
+      <hr />
+
+      <h1>Terms of Use & Disclaimer</h1>
+
+      <h2>1. Content & Copyright Responsibility</h2>
+      <p>
+        Papyrus is strictly a <strong>local document viewer and Text-to-Speech (TTS) reader</strong>. The App does not host, provide, sell, index, or distribute any books, documents, or copyrighted content.
+        Users are solely responsible for the legality, ownership, and copyright compliance of the files they open, convert, back up, or share using the App.
+      </p>
+
+      <h2>2. Subscriptions, Coins & Virtual Items</h2>
+      <ul>
+        <li>Optional Premium plans (Monthly, Annual, or Lifetime) are billed and managed directly through Google Play. Subscriptions renew automatically unless canceled through your Google Play account settings before the renewal date.</li>
+        <li>In-app reading time and Papyrus Coins earned via rewarded ads have no monetary value and cannot be transferred or exchanged for cash.</li>
+      </ul>
+
+      <h2>3. Limitation of Liability ("As-Is")</h2>
+      <p>
+        Papyrus is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind. The developer is not liable for any data loss, device issues, or damages resulting from the use of the App, including the loss of local files or backups. Users are encouraged to keep independent copies of their important documents.
+      </p>
+    </div>
+
+    <!-- TURKISH VERSION -->
+    <div id="content-tr" class="hidden">
+      <div class="meta">Son Güncelleme: 7 Aralık 2026</div>
+
+      <h1>Gizlilik Politikası</h1>
+      <p>
+        Bu Gizlilik Politikası, Jokeizee tarafından geliştirilen <strong>Papyrus</strong> ("Uygulama") uygulamasının veri işleme ilkelerini ve cihaz izinlerini açıklar.
+        Gizliliğiniz önceliğimizdir: Papyrus tamamen <strong>yerel (cihaz içi)</strong> çalışan bir belge okuyucu ve sesli okuma (TTS) uygulamasıdır.
+      </p>
+
+      <h2>1. Yerel Veri ve Belge Gizliliği</h2>
+      <ul>
+        <li><strong>Belge Yüklemesi Yoktur:</strong> Açtığınız, tarattığınız veya yedeklediğiniz tüm PDF, EPUB, DOCX ve TXT dosyaları yalnızca kendi cihazınızda kalır. Kitaplarınız, notlarınız, vurgularınız, okuma istatistikleriniz veya kütüphane verileriniz hiçbir harici sunucuya yüklenmez.</li>
+        <li><strong>Yerel Ayarlar ve Yedekler:</strong> Okuma konumları, özel temalar, telaffuz/kara liste kuralları ve isteğe bağlı <code>.zip</code> yedekleri yalnızca cihazınızda saklanır.</li>
+      </ul>
+
+      <h2>2. Cihaz İzinlerinin Kullanım Amacı</h2>
+      <ul>
+        <li><strong>Tüm Dosyalara Erişim (<code>MANAGE_EXTERNAL_STORAGE</code> / Depolama):</strong> Yalnızca sizin talebinizle cihazınızdaki okunabilir belgeleri (PDF, EPUB, DOCX, TXT) otomatik taramak, seçtiğiniz dosyaları açmak ve kütüphanenizin yerel <code>.zip</code> yedeğini oluşturup geri yüklemek için kullanılır.</li>
+        <li><strong>Diğer Uygulamaların Üzerinde Göster (<code>SYSTEM_ALERT_WINDOW</code>):</strong> İsteğe bağlı Yüzen Altyazı (PiP) özelliği için, başka uygulamaları kullanırken sesli okuma altyazısını ekranda görebilmeniz amacıyla kullanılır.</li>
+        <li><strong>İnternet ve Ağ Erişimi:</strong> Ödüllü reklamların gösterimi (AdMob), Premium abonelik doğrulaması (RevenueCat), yazı tiplerinin yüklenmesi, metin seçtiğinizde isteğe bağlı Google Arama/Çeviri penceresinin açılması ve seçerseniz cihazın çevrimiçi TTS seslerinin çalışması için kullanılır.</li>
+      </ul>
+
+      <h2>3. Üçüncü Taraf Hizmetler</h2>
+      <p>Uygulama, kendi gizlilik politikaları kapsamında sınırlı teknik kimlikler (Reklam Kimliği veya satın alma belirteci gibi) işleyebilen güvenilir üçüncü taraf hizmetler kullanır:</p>
+      <ul>
+        <li><strong>Google AdMob:</strong> Uygulama içi sesli okuma süresi (Papyrus Coin) kazanmak için isteğe bağlı ödüllü video reklamları göstermek amacıyla kullanılır. (<a href="https://policies.google.com/privacy" target="_blank">Google Gizlilik Politikası</a>)</li>
+        <li><strong>RevenueCat ve Google Play Faturalandırma:</strong> İsteğe bağlı Premium abonelik ve ömür boyu satın alma işlemlerini doğrulamak için kullanılır. (<a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Gizlilik Politikası</a>)</li>
+        <li><strong>Google Arama ve Google Çeviri (WebView):</strong> Yalnızca bir metin seçip "Ara" veya "Çevir" butonuna bastığınızda açılır.</li>
+      </ul>
+
+      <h2>4. Çocukların Gizliliği</h2>
+      <p>Papyrus 13 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamaz.</p>
+
+      <h2>5. İletişim</h2>
+      <p>Bu Gizlilik Politikası hakkında sorularınız için bizimle iletişime geçebilirsiniz: <a href="mailto:jokeizee.support@gmail.com">jokeizee.support@gmail.com</a></p>
+
+      <hr />
+
+      <h1>Kullanım Koşulları ve Sorumluluk Reddi</h1>
+
+      <h2>1. İçerik ve Telif Hakkı Sorumluluğu</h2>
+      <p>
+        Papyrus yalnızca <strong>yerel bir belge görüntüleyici ve sesli okuyucudur</strong>. Uygulama hiçbir kitap, belge veya telifli içerik barındırmaz, sağlamaz, satmaz veya dağıtmaz.
+        Uygulama üzerinden açılan, dönüştürülen, yedeklenen veya paylaşılan tüm dosyaların telif hakkı ve yasal sorumluluğu tamamen kullanıcıya aittir.
+      </p>
+
+      <h2>2. Abonelikler ve Uygulama İçi Coin</h2>
+      <ul>
+        <li>İsteğe bağlı Premium planları (Aylık, Yıllık veya Ömür Boyu) doğrudan Google Play üzerinden faturalandırılır ve yönetilir. Abonelikler, yenileme tarihinden önce Google Play hesap ayarlarından iptal edilmedikçe otomatik yenilenir.</li>
+        <li>Ödüllü reklamlarla kazanılan okuma süreleri ve Papyrus Coin'lerin parasal karşılığı yoktur; devredilemez veya nakde çevrilemez.</li>
+      </ul>
+
+      <h2>3. Sorumluluğun Sınırlandırılması ("Olduğu Gibi")</h2>
+      <p>
+        Papyrus herhangi bir garanti verilmeksizin "OLDUĞU GİBİ" sunulmaktadır. Geliştirici, uygulamanın kullanımından doğabilecek yerel dosya/yedek kaybı veya cihaz sorunlarından sorumlu tutulamaz. Önemli belgelerinizin ayrı yedeklerini tutmanız önerilir.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.documentElement.lang = lang;
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('tr')) {
+      setLang('tr');
+    }
+  </script>
+</body>
+</html>
